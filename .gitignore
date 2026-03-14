@@ -1,0 +1,24 @@
+*.bin
+*.o
+*.npy
+preprocessor
+nemotron-speech
+
+# Test binaries
+test_*
+debug_*
+dump_*
+
+# Editor files
+*.swp
+*~
+/data/*
+/weights/*
+/streaming_ref/*
+
+
+*.gguf
+ggml/*
+ggml
+
+nemotron-asr.cpp
